@@ -55,6 +55,9 @@
 - Users should be able to add an image to either their business or a business they have visited.
 - Users should be able to remove their images from a business.
 
+        Required:
+            - Preview Image
+
         Accessed through:
             - BusinessId
             - UserId
