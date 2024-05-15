@@ -31,6 +31,6 @@
 - As a **General User** I want to be able to view my friended accounts of people that I know or trust, so that I can see the reviews that they write and images they post. I also want to be able to add new friends, and remove old ones, so that I can be friends with only the people that I want to.
 
 ## Inherit: Users
-        - As a **New User** I want to be able to create an account so that I can use the service provided and save my data for future sessions.
-        - As a **Existing User** I want to input my credentials so that I can access my existing account. I also want to be able to access my information and edit/delete my account to keep my information accurate and consistent.
-        - As a **Logged in User** I want to leave my session, so that I can not be logged in anymore
+- As a **New User** I want to be able to create an account so that I can use the service provided and save my data for future sessions.
+- As a **Existing User** I want to input my credentials so that I can access my existing account. I also want to be able to access my information and edit/delete my account to keep my information accurate and consistent.
+- As a **Logged in User** I want to leave my session, so that I can not be logged in anymore
